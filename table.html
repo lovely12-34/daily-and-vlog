@@ -5,7 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>班級課表</title>
     <link rel="stylesheet" href="css/table.css">
+<style>
+  td {
+    vertical-align: middle; /* 讓所有格子的文字都在正中間 */
+    text-align: center;
+  }
+
+  .course {
+    background-color: #eef2ff; /* 淺紫藍色底色 */
+    color: #1e293b;            /* 深灰字體 */
+    font-weight: bold;         /* 字體加粗 */
+    border: 1px solid #c7d2fe; /* 細邊框 */
+  }
+</style>
 </head>
+
 <body>
 
     <!-- 導覽列 -->
@@ -48,7 +62,7 @@
                         <div></div>
                         <div></div>
                     </td>
-                    <td rowspan="2">
+                    <td rowspan="2" class="course">
                         <div>體育（球類桌球）</div>
                         <div>樂育堂</div>
                     </td>
